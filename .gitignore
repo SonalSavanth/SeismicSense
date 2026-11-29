@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+data/waveforms/
+data/lola/
+outputs/*.png
+outputs/*.html
+outputs/*.csv
+*.egg-info/
+.DS_Store
